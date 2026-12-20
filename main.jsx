@@ -1,3 +1,4 @@
+
 import React, { useMemo, useState } from 'react';
 import { createRoot } from 'react-dom/client';
 import { Search, Plus, Send, Paperclip, Mic, MoreHorizontal, ArrowLeft, ShieldCheck, Sparkles, Users, MessageCircle, Settings, Image as ImageIcon } from 'lucide-react';
